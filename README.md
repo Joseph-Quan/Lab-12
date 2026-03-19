@@ -10,9 +10,9 @@
 
 ## Kết quả thực tế
 
-| Trạng thái ban đầu | Sau khi tải dữ liệu |
-|:---:|:---:|
-| ![Trạng thái ban đầu](screenshots/before.png) | ![Dữ liệu đã tải](screenshots/after.png) |
+|        Trạng thái ban đầu         |     Sau khi tải dữ liệu      |
+|:---------------------------------:|:----------------------------:|
+| ![Trạng thái ban đầu](before.png) | ![Dữ liệu đã tải](after.png) |
 
 ## Cách hoạt động
 1. **Giao diện:** Gồm một `TextView` để hiển thị kết quả và một `Button` để kích hoạt việc tải dữ liệu.
